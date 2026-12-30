@@ -101,7 +101,8 @@ jobs:
             esac
 
             filename=$(basename "$f")
-            package="${filename%%_*}"
+            package="${filename%%-[0-9]*}"
+            package="${package%%_*}"
 
             cp -v "$f" "out/${package}_${VERSION}_${arch}.${ext}"
           done
