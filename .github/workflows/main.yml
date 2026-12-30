@@ -36,6 +36,11 @@ jobs:
         run: |
           sudo apt update
           sudo apt install -y wget rsync build-essential xz-utils zstd git coreutils
+          echo "===== GNU INSTALL CHECK ====="
+          command -v install
+          install --version
+          test "$(install --version | head -n 1 | grep -c 'GNU coreutils')" -eq 1
+
 
       - name: Download SDK
         run: |
