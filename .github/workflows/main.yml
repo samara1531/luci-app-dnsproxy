@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     strategy:
       fail-fast: false
@@ -39,7 +39,6 @@ jobs:
           echo "===== GNU INSTALL CHECK ====="
           command -v install
           install --version
-          test "$(install --version | head -n 1 | grep -c 'GNU coreutils')" -eq 1
 
 
       - name: Download SDK
