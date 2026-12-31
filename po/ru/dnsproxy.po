@@ -175,7 +175,7 @@ msgstr "Неверный URI"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:359
 msgid "Keep current mode"
-msgstr "Использовать основной режим"
+msgstr "Наследовать из общих настроек"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:180
 msgid "Listen address"
