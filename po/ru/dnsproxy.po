@@ -160,7 +160,7 @@ msgid ""
 "Fastest address performs additional IP reachability tests and is a "
 "different, slower operation."
 msgstr ""
-"Режим «Самый быстрый адрес» опрашивает все основные сервера и дополнительно проверяет доступность IP-адресов, "
+"Режим «Самый быстрый адрес» Опрашивает все основные DNS-серверы и выбирает самый быстрый IP-адрес сайта, "
 "поэтому работает медленнее."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:226
