@@ -13,7 +13,7 @@ msgid ""
 "changes elsewhere on this page are not included."
 msgstr ""
 "Профиль заменяет сразу три списка: bootstrap-серверы, вышестоящие и "
-"запасные. Несохранённые изменения в остальных полях страницы не учитываются."
+"запасные."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:341
 msgid "Add DNS profile"
@@ -158,7 +158,7 @@ msgid ""
 "Fastest address performs additional IP reachability tests and is a "
 "different, slower operation."
 msgstr ""
-"Режим «Самый быстрый адрес» дополнительно проверяет доступность IP-адресов, "
+"Режим «Самый быстрый адрес» опрашивает все основные сервера и дополнительно проверяет доступность IP-адресов, "
 "поэтому работает медленнее."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:226
@@ -175,7 +175,7 @@ msgstr "Неверный URI"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:359
 msgid "Keep current mode"
-msgstr "Не менять текущий режим"
+msgstr "Использовать основной режим"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:180
 msgid "Listen address"
@@ -257,7 +257,7 @@ msgstr "Вышестоящий DNS"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:326
 msgid "Upstream DNS Server"
-msgstr "Вышестоящий (основной) DNS"
+msgstr "Вышестоящий (основной) сервер DNS"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:225
 #: htdocs/luci-static/resources/view/dnsproxy.js:358
@@ -284,7 +284,7 @@ msgstr "Подробный журнал"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:18
 msgid "first DNS response wins."
-msgstr "берётся первый полученный ответ DNS."
+msgstr "опрашиваются все основные сервера. выбирается первый полученный ответ DNS."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:81
 msgid "non-empty value"
@@ -292,7 +292,7 @@ msgstr "не пустое значение"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:17
 msgid "one upstream per request."
-msgstr "каждый запрос уходит на один сервер."
+msgstr "Использовать один DNS-сервер для каждого запроса."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:19
 msgid "tests returned IP addresses."
