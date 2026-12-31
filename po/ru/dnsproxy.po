@@ -292,11 +292,11 @@ msgstr "не пустое значение"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:17
 msgid "one upstream per request."
-msgstr "Использовать один DNS-сервер для каждого запроса."
+msgstr "Распределяет DNS-запросы между основными upstream-серверами."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:19
 msgid "tests returned IP addresses."
-msgstr "проверяются IP-адреса из ответов."
+msgstr "дополнительно проверяются IP-адреса из ответов."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:90
 msgid "unique value"
