@@ -13,7 +13,7 @@ msgid ""
 "changes elsewhere on this page are not included."
 msgstr ""
 "Профиль заменяет сразу три списка: bootstrap-серверы, вышестоящие и "
-"запасные."
+"резевные."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:341
 msgid "Add DNS profile"
