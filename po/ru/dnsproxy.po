@@ -64,10 +64,12 @@ msgstr ""
 #: htdocs/luci-static/resources/view/dnsproxy.js:334
 msgid ""
 "Create reusable templates here. Applying a template does not modify the "
-"template itself."
+"template itself.\n"
+"DoH, DoT, DoQ and DNSCrypt support."
 msgstr ""
 "Здесь создаются шаблоны для повторного использования. При применении сам "
-"шаблон не меняется."
+"шаблон не меняется.\n"
+"Поддержка DoH, DoT, DoQ и DNSCrypt."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:159
 #: root/usr/share/luci/menu.d/luci-app-dnsproxy.json:3
