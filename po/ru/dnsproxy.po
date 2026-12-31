@@ -62,14 +62,11 @@ msgstr ""
 "Сначала создайте и сохраните профиль ниже, в разделе «Шаблоны профилей DNS»."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:334
-msgid ""
-"Create reusable templates here. Applying a template does not modify the "
-"template itself.\n"
-"DoH, DoT, DoQ and DNSCrypt support."
-msgstr ""
-"Здесь создаются шаблоны для повторного использования. При применении сам "
-"шаблон не меняется.\n"
-"Поддержка DoH, DoT, DoQ и DNSCrypt."
+msgid "Create reusable templates here. Applying a template does not modify the template itself."
+msgstr "Здесь создаются шаблоны для повторного использования. При применении сам шаблон не меняется."
+
+msgid "DoH, DoT, DoQ and DNSCrypt support."
+msgstr "Поддержка DoH, DoT, DoQ и DNSCrypt."
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:159
 #: root/usr/share/luci/menu.d/luci-app-dnsproxy.json:3
