@@ -330,8 +330,12 @@ return view.extend({
 		so = ss.option(form.DynamicList, 'fallback', _('Fallback DNS Server'));
 		so.readonly = true
 
-		o = s.taboption('servers', form.SectionValue, '_profiles', form.GridSection, 'profile', _('DNS profile templates'),
-			_('Create reusable templates here. Applying a template does not modify the template itself.\nDoH, DoT, DoQ and DNSCrypt support.'));
+        o = s.taboption('servers', form.SectionValue, '_profiles', form.GridSection, 'profile', _('DNS profile templates'),
+	        E('div', {}, [
+		        _('Create reusable templates here. Applying a template does not modify the template itself.'),
+	         	E('br'),
+	        	_('DoH, DoT, DoQ and DNSCrypt support.')
+        	]));
 		ss = o.subsection;
 		ss.anonymous = true;
 		ss.addremove = true;
