@@ -331,7 +331,7 @@ return view.extend({
 		so.readonly = true
 
 		o = s.taboption('servers', form.SectionValue, '_profiles', form.GridSection, 'profile', _('DNS profile templates'),
-			_('Create reusable templates here. Applying a template does not modify the template itself.'));
+			_('Create reusable templates here. Applying a template does not modify the template itself.\nDoH, DoT, DoQ and DNSCrypt support.'));
 		ss = o.subsection;
 		ss.anonymous = true;
 		ss.addremove = true;
