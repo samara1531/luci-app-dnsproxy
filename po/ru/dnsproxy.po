@@ -37,7 +37,7 @@ msgstr "Bootstrap DNS"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:323
 msgid "Bootstrap DNS Server"
-msgstr "Bootstrap-сервер DNS"
+msgstr "Bootstrap (загрузочный) сервер DNS"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:233
 msgid "Cache"
@@ -143,11 +143,11 @@ msgstr "Не удалось применить профиль DNS: %s"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:395
 msgid "Fallback DNS"
-msgstr "Запасной DNS"
+msgstr "Резервный DNS"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:330
 msgid "Fallback DNS Server"
-msgstr "Запасной сервер DNS"
+msgstr "Резервный сервер DNS"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:19
 msgid "Fastest address"
@@ -257,7 +257,7 @@ msgstr "Вышестоящий DNS"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:326
 msgid "Upstream DNS Server"
-msgstr "Вышестоящий сервер DNS"
+msgstr "Вышестоящий (основной) DNS"
 
 #: htdocs/luci-static/resources/view/dnsproxy.js:225
 #: htdocs/luci-static/resources/view/dnsproxy.js:358
